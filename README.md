@@ -1,4 +1,4 @@
-## MOVED TO [TANGLED](https://tangled.org/rysieko.pl/nixossmth)
+# [Self hosted now](https://nix.rysieko.pl) 
 ------------------------------------------------------------
 ## asdasd
 Hello. This is my nixos config. Dont use it if you are not a masochist. 
